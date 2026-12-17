@@ -73,7 +73,10 @@ st.markdown(
     """
     <div class="header-card">
         <p class="header-title">Smart Study &amp; Exam Revision Planner Agent</p>
+<<<<<<< HEAD
         
+=======
+>>>>>>> main
     </div>
     """,
     unsafe_allow_html=True,
