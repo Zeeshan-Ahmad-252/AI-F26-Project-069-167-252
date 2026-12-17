@@ -73,7 +73,6 @@ st.markdown(
     """
     <div class="header-card">
         <p class="header-title">Smart Study &amp; Exam Revision Planner Agent</p>
-        <p class="header-sub">Perceive (<code>syllabus.csv</code>) &rarr; Decide (Priority Score &amp; Slots) &rarr; Act (Schedule &amp; Progress)</p>
     </div>
     """,
     unsafe_allow_html=True,
