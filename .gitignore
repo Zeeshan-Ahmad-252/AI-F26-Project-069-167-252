@@ -3,3 +3,4 @@ Tasks/teacher
 
 .env
 .venv
+__pycache__/
